@@ -16,7 +16,7 @@ class Solution:
         
         
         curr = head
-        second = head.next
+        second = head
         while second and second.next:
             curr = curr.next
             second = second.next.next
